@@ -46,9 +46,9 @@ AT Protocol uses **lexicons** to define record schemas. This project composes mu
 
 | Lexicon | Purpose |
 |---------|---------|
-| `app.yourname.place` | A place record — name, location ref, category, description |
-| `app.yourname.review` | A review record — subject strongRef, rating, text, photos |
-| `app.yourname.photo` | A photo record — blob ref, dimensions, alt text, MIME type |
+| `app.moxmaps.place` | A place record — name, location ref, category, description |
+| `app.moxmaps.review` | A review record — subject strongRef, rating, text, photos |
+| `app.moxmaps.photo` | A photo record — blob ref, dimensions, alt text, MIME type |
 
 ### How Lexicons Compose
 ```
@@ -113,9 +113,9 @@ The `strongRef` pattern lets reviews point to **any** record — places, other r
 │ ├── styles.css
 │ └── app.js # Map initialisation, API calls, UI logic
 ├── lexicons/
-│ ├── place.json # app.yourname.place
-│ ├── review.json # app.yourname.review
-│ └── photo.json # app.yourname.photo
+│ ├── place.json # app.moxmaps.place
+│ ├── review.json # app.moxmaps.review
+│ └── photo.json # app.moxmaps.photo
 ├── docs/
 │ └── federation.md # Explanation of lexicon composition and indexing
 └── README.md # You are here

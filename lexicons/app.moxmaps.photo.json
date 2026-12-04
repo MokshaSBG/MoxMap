@@ -1,0 +1,19 @@
+{
+  "lexicon": 1,
+  "id": "app.moxmaps.photo",
+  "defs": {
+    "main": {
+      "type": "record",
+      "key": "tid",
+      "record": {
+        "type": "object",
+        "required": ["blob", "createdAt"],
+        "properties": {
+          "blob": { "type": "blob", "accept": ["image/jpeg", "image/png"], "maxSize": 5000000 },
+          "alt": { "type": "string", "maxLength": 1000 },
+          "createdAt": { "type": "string", "format": "datetime" }
+        }
+      }
+    }
+  }
+}
